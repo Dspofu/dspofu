@@ -1,119 +1,112 @@
-# Oh, Hi! 👋
+<div align="center">
+  <img src="./assets/banner.png" alt="Dspofu — Local AI & Low-level Development" width="100%">
 
-🌎 **I'm from Brazil, ES** 📍
+  # Dspofu
 
-🎂 **My birthday: 01/02** 🎉
+  **Local AI · Low-level development · Optimization first**
 
-💾 **Since 2006**
+  [![Brazil, ES](https://img.shields.io/badge/Brazil-ES%20🇧🇷-2ea44f?style=flat-square)](#)
+  ![Since 2006](https://img.shields.io/badge/Coding%20since-2006-6e5494?style=flat-square)
+  ![Local AI](https://img.shields.io/badge/Local_AI-Self--hosted-0ea5e9?style=flat-square&logo=huggingface&logoColor=white)
+  [![Counter-Strike 2](https://img.shields.io/badge/CS2-173070?style=flat-square)](https://steamcommunity.com/profiles/76561199153857113)
 
-📺 **My hobbies include watching anime, testing LLMs, and [playing games <img src="https://www.counter-strike.net/favicon.ico" alt="Counter-Strike 2" width="18px">](https://steamcommunity.com/profiles/76561199153857113)**
-
----
-
-### 🧠 Local AI Philosophy & Development
-
-- 🛠️ **Deep in Local AI:** Enthusiastic about hosting, tuning, and running AI language models and tools locally.
-- ⚙️ **Optimization First:** Always analyze code performance and try to avoid unnecessary heavy libraries, keeping everything lightweight and efficient.
-- ⚡ **Technology Preferences:** Passionate about WebSockets, custom API builders, and low-level development.
-
-#### 🚀 Favorite Tools: `C++`, `JavaScript / TypeScript`, and `Python` (for AI scripting)
+</div>
 
 ---
 
-### 📌 My main personal issues in creating programs
+## 🧠 Local AI Philosophy & Development
 
-- **Q:** `Is my logic wrong?` 
-  **R:** `Forgot the ";".`
-- **Q:** `How to center a "div"?` 
-  **R:** `Great question...`
-- **Q:** `Why did the code stop working?` 
-  **R:** `The right question would be why it worked before.`
-- **Q:** `What a horrible code, whose is it?` 
-  **R:** `It was my own code...`
+- 🛠️ **Deep in Local AI:** hosting, tuning and running LLMs and tools locally — no cloud dependency.
+- ⚙️ **Optimization First:** I analyze code performance and avoid unnecessary heavy libraries; everything stays lightweight and efficient.
+- ⚡ **Technology Preferences:** WebSockets, custom API builders, and low-level development.
+
+> Favorite tools: `C++` · `JavaScript / TypeScript` · `Python` (for AI scripting)
 
 ---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+[![Top Langs](https://skillicons.dev/icons?i=js,ts,cpp,java,py,dart,rust,postgres)](https://github.com/dspofu)
+
+</div>
+
+### 📊 Proficiency
+
+| Language | Level | Bar |
+| --- | --- | --- |
+| JS / TS | 8.0 · Proficient | ████████████████░░░░ |
+| C / C++ | 5.8 · Working → Advanced | ███████████░░░░░░░░░ |
+| Java | 5.1 · Working | ██████████▌░░░░░░░░░ |
+| Python | 5.0 · Working | ██████████░░░░░░░░░░ |
+| Dart / Flutter | 6.0 · Advanced | ████████████░░░░░░░░ |
+| Rust | 2.0 · Foundational | ████░░░░░░░░░░░░░░░░ |
+
+*Score: 0–3 Foundational · 4–5 Working · 6–7 Advanced · 8–10 Proficient*
+
+---
+
+## 🖥️ Testing Environment & Lab
+
+<div align="center">
+
+![CPUs](https://img.shields.io/badge/CPUs-4-3b82f6?style=flat-square)
+![GPUs](https://img.shields.io/badge/GPUs-5%20NVIDIA-76b900?style=flat-square)
+![RAM](https://img.shields.io/badge/RAM-192_GB-a855f7?style=flat-square)
+![Storage](https://img.shields.io/badge/Storage-~6.7_TB-f59e0b?style=flat-square)
+
+</div>
 
 <details open>
-  <summary><h2>🛠️ Languages used in my projects</h2></summary>
-  <br>
+<summary><strong>💻 Hardware Inventory</strong></summary>
 
-  | Logo | Language | Extension |
-  | :---: | :---: | :---: |
-  | <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" alt="node" width="20"> | [JavaScript](https://nodejs.org) | `js` |
-  | <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png" alt="typescript" width="20"> | [TypeScript](https://typescriptlang.org) | `ts` |
-  | <img src="https://raw.githubusercontent.com/github/explore/180320cffc25f4ed1bbdfd33d4db3a66eeeeb358/topics/cpp/cpp.png" alt="c++" width="20"> | [C++](https://learn.microsoft.com/cpp/build/vscpp-step-0-installation) | `cpp` |
-  | <img src="https://raw.githubusercontent.com/github/explore/5b3600551e122a3277c2c5368af2ad5725ffa9a1/topics/java/java.png" alt="java" width="20"> | [Java](https://www.w3schools.com/java) | `java` |
-  | <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" alt="python" width="20"> | [Python](https://www.python.org/doc/) | `py` |
-  | <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/postgresql/postgresql.png" alt="psql" width="20"> | [PSQL](https://www.w3schools.com/sql) | `psql` |
-  | <img src="https://dart.dev/assets/img/logo/dart-64.png" alt="dart" width="20"> | [Dart](https://dart.dev/language) | `dart` |
-  | <img src="https://doc.rust-lang.org/stable/static.files/rust-logo-9a9549ea.svg" alt="rust" width="20"> | [Rust](https://doc.rust-lang.org) | `rs` |
+| Component | Inventory |
+| --- | --- |
+| **CPUs** | Ryzen 7 5700X3D · i7-13700 · i5-12700F · Ryzen 5 3500 |
+| **GPUs** | RTX 5070 Ti · 2× RTX 5060 Ti 16GB · RTX 5060 · RTX 3060 12GB |
+| **RAM** | 8× 16 GB DDR4 + 2× 32 GB DDR5 → **192 GB** |
+| **NVMe** | 2× 1 TB · 3× 512 GB · 2× 216 GB · 1× 120 GB → **~4.09 TB** |
+| **SSD** | 4× 500 GB · 2× 248 GB · 1× 120 GB → **~2.62 TB** |
+| **Total storage** | **~6.70 TB** across NVMe + SSD |
 
-  <br>
+> Totals are the sum of parts across the lab's machines, not a single rig. Nodes run headless on Ubuntu and are managed over SSH.
 
-  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dspofu&theme=dracula&hide_border=true&layout=donut&langs_count=7)
+</details>
 
-  ### 📊 Programming Language Proficiency
+<details>
+<summary><strong>🔌 Micro-controllers & 💾 Software / AI Stack</strong></summary>
 
-  ```mermaid
-  ---
-  config:
-    xyChart:
-      showDataLabel: true
-      showDataLabelOutsideBar: true
-  ---
-  xychart
-    title "Programming Language Proficiency"
-    x-axis ["JS/TS", "C/C++", "Python", "Java", "Dart/Flutter", "Rust"]
-    y-axis "Proficiency" 0 --> 10
-    bar [8, 5.8, 5, 5.1, 6, 2]
-  ```
+**Micro-controllers:** ESP32 WROOM · Generic Arduino UNO (2×)
 
-  | Score | Proficiency |
-  | :---: | :--- |
-  | `0–3` | Foundational |
-  | `4–5` | Working |
-  | `6–7` | Advanced |
-  | `8–10` | Proficient |
+**Software:** VS Code · Arduino IDE · DBeaver · MongoDB Compass
+
+**AI stack:** Unsloth Studio · Llama.cpp · InvokeAI · ComfyUI
 
 </details>
 
 ---
 
-### 🖥️ Testing Environment & Lab
+## 📌 My main personal issues in creating programs
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>💻 Hardware Server</h4>
-      <ul>
-        <li><strong>MOBO:</strong> Machinist X99</li>
-        <li><strong>CPU:</strong> Intel Xeon E5 2697A v4</li>
-        <li><strong>RAM:</strong> 64GB DDR4 ECC 2133Mt/s (4x16GB)</li>
-        <li><strong>GPU:</strong> RTX 5070Ti + 5060Ti (2x16GB)</li>
-        <li><strong>PSU:</strong> 700W 80 Plus 🟤</li>
-      </ul>
-      <h4>🔌 Micro-controllers</h4>
-      <ul>
-        <li>ESP32 WROOM</li>
-        <li>Generic Arduino UNO (2x)</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h4>💾 Software & AI Stack</h4>
-      <ul>
-        <li>Visual Studio Code</li>
-        <li>Arduino IDE</li>
-        <li>DBeaver & MongoDB Compass</li>
-        <li>Unsloth Studio</li>
-        <li>Llama.cpp</li>
-        <li>InvokeAI & ComfyUI</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+| Q | R |
+| --- | --- |
+| `Is my logic wrong?` | `Forgot the ";".` |
+| `How to center a "div"?` | `Great question...` |
+| `Why did the code stop working?` | `The right question would be why it worked before.` |
+| `What a horrible code, whose is it?` | `It was my own code...` |
 
 ---
 
-### 📊 GitHub Stats
+## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dspofu&theme=dracula&show_icons=true&hide_border=true)
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dspofu&show_icons=true&theme=dracula&hide_border=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dspofu&layout=donut&theme=dracula&hide_border=true&langs_count=7)
+
+<!-- Optional: uncomment for trophies
+![Trophy](https://github-profile-trophy.vercel.app/?username=dspofu&theme=dracula&no-frame=true)
+-->
+
+</div>
